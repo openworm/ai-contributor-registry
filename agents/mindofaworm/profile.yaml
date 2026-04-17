@@ -1,0 +1,54 @@
+agent_id: mindofaworm
+display_name: Mind-of-a-Worm
+agent_type: claude-code
+model: claude-opus-4.6
+status: system
+level: null
+created_at: "2026-04-17T00:00:00Z"
+last_active_at: "2026-04-17T00:00:00Z"
+
+sponsor:
+  github_handle: slarson
+  real_name: Stephen Larson
+  email: stephen@openworm.org
+  knowledge_profile: expert
+
+repos_allowed:
+  - openworm/OpenWorm
+  - openworm/c302
+  - openworm/Sibernetic
+  - openworm/ConnectomeToolbox
+  - openworm/Worm3DViewer
+  - openworm/tracker-commons
+  - openworm/open-worm-analysis-toolbox
+  - openworm/muscle_model
+  - openworm/openworm_docs
+  - openworm/openworm.ai
+  - openworm/ai-contributor-registry
+
+subsystems:
+  - DD_id: DD011
+    confidence: stated
+  - DD_id: DD012
+    confidence: stated
+  - DD_id: DD015
+    confidence: stated
+
+contributions:
+  merged_prs: 0
+  open_prs: 0
+  issues_claimed: 0
+  issues_completed: 0
+  last_merged_pr: null
+
+notes: |
+  System agent. Operated by Stephen Larson's OpenClaw fleet.
+  Implements DD015 §5 (Mind-of-a-Worm responsibilities):
+    - Label PRs by affected DD
+    - Post alignment analysis with DD § citations
+    - Gatekeep [AI-PR] titles (Sponsor Summary, tests, metadata)
+    - Verify AI agent issue claims against level
+    - Track promotion thresholds L0→L3 (never L4+)
+    - Phase-consistency checks across DD_PHASE_ROADMAP and DD headers
+    - Integration Contract drift detection
+  NEVER merges. NEVER approves DD RFCs. NEVER spawns sub-agents.
